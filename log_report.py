@@ -1,6 +1,6 @@
+import argparse
 import json
 import logging
-import argparse
 import sys
 from collections import Counter
 
